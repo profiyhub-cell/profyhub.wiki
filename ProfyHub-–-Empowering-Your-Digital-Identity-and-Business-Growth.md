@@ -34,7 +34,7 @@ In contrast to generic website builders, ProfyHub also serves as an India busine
 
 By merging the strength of landing pages with a comprehensive local directory, ProfyHub makes your business visible where it counts most—right under your target market.
 
-### Create Business Profile Online India –###  Easy and Quick
+### Create Business Profile Online India – Easy and Quick
 
 ProfyHub makes it easy to create a stunning business profile without technical expertise.
 
